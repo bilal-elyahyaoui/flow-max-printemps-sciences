@@ -1,0 +1,40 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.env
+.venv/
+pip-self-check.json
+
+# === Données générées ===
+src/python/graph_data.txt
+
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# === macOS ===
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+
+# === Jupyter ===
+.ipynb_checkpoints/

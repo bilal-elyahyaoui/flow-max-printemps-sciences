@@ -1,0 +1,218 @@
+{
+  "source": {
+    "id": "IN",
+    "type": 0,
+    "x": 50,
+    "y": 50
+  },
+  "sink": {
+    "id": "OUT",
+    "type": 1,
+    "x": 1144.0178985595703,
+    "y": 508.4107666015625
+  },
+  "links": [
+    {
+      "capacity": 20,
+      "sourceId": "IN",
+      "targetId": "B"
+    },
+    {
+      "capacity": 10,
+      "sourceId": "IN",
+      "targetId": "C"
+    },
+    {
+      "capacity": 10,
+      "sourceId": "C",
+      "targetId": "G"
+    },
+    {
+      "capacity": 20,
+      "sourceId": "B",
+      "targetId": "E"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "G",
+      "targetId": "E"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "E",
+      "targetId": "D"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "E",
+      "targetId": "F"
+    },
+    {
+      "capacity": 30,
+      "sourceId": "F",
+      "targetId": "H"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "E",
+      "targetId": "H"
+    },
+    {
+      "capacity": 20,
+      "sourceId": "D",
+      "targetId": "H"
+    },
+    {
+      "capacity": 35,
+      "sourceId": "H",
+      "targetId": "I"
+    },
+    {
+      "capacity": 25,
+      "sourceId": "H",
+      "targetId": "J"
+    },
+    {
+      "capacity": 30,
+      "sourceId": "I",
+      "targetId": "OUT"
+    },
+    {
+      "capacity": 25,
+      "sourceId": "J",
+      "targetId": "OUT"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "K"
+    },
+    {
+      "capacity": 10,
+      "sourceId": "IN",
+      "targetId": "L"
+    },
+    {
+      "capacity": 10,
+      "sourceId": "L",
+      "targetId": "F"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "K",
+      "targetId": "D"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "A"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "A",
+      "targetId": "G"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "M"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "M",
+      "targetId": "J"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "IN",
+      "type": 0,
+      "x": 50,
+      "y": 50
+    },
+    {
+      "id": "OUT",
+      "type": 1,
+      "x": 1144.0178985595703,
+      "y": 508.4107666015625
+    },
+    {
+      "id": "B",
+      "type": 2,
+      "x": -26.242517471313477,
+      "y": 178.4214334487915
+    },
+    {
+      "id": "C",
+      "type": 2,
+      "x": -28.374467134475708,
+      "y": 453.4385871887207
+    },
+    {
+      "id": "D",
+      "type": 3,
+      "x": 479.42078018188477,
+      "y": 715.3015060424805
+    },
+    {
+      "id": "E",
+      "type": 3,
+      "x": 410.0020999908447,
+      "y": 378.0958843231201
+    },
+    {
+      "id": "F",
+      "type": 3,
+      "x": 594.14501953125,
+      "y": 244.51079559326172
+    },
+    {
+      "id": "G",
+      "type": 3,
+      "x": 246.7515754699707,
+      "y": 544.8934078216553
+    },
+    {
+      "id": "H",
+      "type": 3,
+      "x": 687.949410200119,
+      "y": 513.1322536468506
+    },
+    {
+      "id": "I",
+      "type": 3,
+      "x": 892.6134223937988,
+      "y": 368.1619625091553
+    },
+    {
+      "id": "J",
+      "type": 3,
+      "x": 896.793794631958,
+      "y": 695.1510879993439
+    },
+    {
+      "id": "K",
+      "type": 2,
+      "x": 480.4993839263916,
+      "y": 924.9803915023804
+    },
+    {
+      "id": "L",
+      "type": 2,
+      "x": 591.0774993896484,
+      "y": 85.88700580596924
+    },
+    {
+      "id": "A",
+      "type": 2,
+      "x": -15.986080646514893,
+      "y": 728.9482288360596
+    },
+    {
+      "id": "M",
+      "type": 2,
+      "x": 900.0098571777344,
+      "y": 925.601188659668
+    }
+  ]
+}

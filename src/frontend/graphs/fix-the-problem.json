@@ -1,0 +1,145 @@
+{
+  "source": {
+    "id": "IN",
+    "type": 0,
+    "x": -100,
+    "y": 300
+  },
+  "sink": {
+    "id": "OUT",
+    "type": 1,
+    "x": 1300,
+    "y": 300
+  },
+  "links": [
+    {
+      "capacity": 15,
+      "sourceId": "IN",
+      "targetId": "A"
+    },
+    {
+      "capacity": 3,
+      "sourceId": "C",
+      "targetId": "OUT"
+    },
+    {
+      "capacity": 8,
+      "sourceId": "B",
+      "targetId": "OUT"
+    },
+    {
+      "capacity": 4,
+      "sourceId": "G",
+      "targetId": "OUT"
+    },
+    {
+      "capacity": 1,
+      "sourceId": "D",
+      "targetId": "B"
+    },
+    {
+      "capacity": 1,
+      "sourceId": "G",
+      "targetId": "B"
+    },
+    {
+      "capacity": 3,
+      "sourceId": "C",
+      "targetId": "B"
+    },
+    {
+      "capacity": 3,
+      "sourceId": "D",
+      "targetId": "C"
+    },
+    {
+      "capacity": 1,
+      "sourceId": "F",
+      "targetId": "C"
+    },
+    {
+      "capacity": 2,
+      "sourceId": "F",
+      "targetId": "D"
+    },
+    {
+      "capacity": 4,
+      "sourceId": "F",
+      "targetId": "E"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "E",
+      "targetId": "G"
+    },
+    {
+      "capacity": 1,
+      "sourceId": "E",
+      "targetId": "D"
+    },
+    {
+      "capacity": 3,
+      "sourceId": "E",
+      "targetId": "B"
+    },
+    {
+      "capacity": 3,
+      "sourceId": "A",
+      "targetId": "D"
+    },
+    {
+      "capacity": 7,
+      "sourceId": "A",
+      "targetId": "F"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "A",
+      "targetId": "E"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "type": 2,
+      "x": 100,
+      "y": 300
+    },
+    {
+      "id": "B",
+      "type": 3,
+      "x": 973.5529556274414,
+      "y": 294.63309890031815
+    },
+    {
+      "id": "C",
+      "type": 3,
+      "x": 972.3864812850952,
+      "y": 64.82686233520508
+    },
+    {
+      "id": "D",
+      "type": 3,
+      "x": 684.6506195068359,
+      "y": 307.23621559143066
+    },
+    {
+      "id": "E",
+      "type": 3,
+      "x": 419.3373031616211,
+      "y": 512.5353136062622
+    },
+    {
+      "id": "F",
+      "type": 3,
+      "x": 412.8860664367676,
+      "y": 71.20747184753418
+    },
+    {
+      "id": "G",
+      "type": 3,
+      "x": 974.1009407043457,
+      "y": 507.53314685821533
+    }
+  ]
+}

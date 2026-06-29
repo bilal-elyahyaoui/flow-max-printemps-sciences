@@ -1,0 +1,357 @@
+{
+  "source": {
+    "id": "IN",
+    "type": 0,
+    "x": -1433.840721130371,
+    "y": 290.0445213317871
+  },
+  "sink": {
+    "id": "OUT",
+    "type": 1,
+    "x": 305.7854309082031,
+    "y": 298.36289978027344
+  },
+  "links": [
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "A"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "C"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "F"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "J"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "K"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "L"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "M"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "N"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "O"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "IN",
+      "targetId": "P"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "P",
+      "targetId": "B"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "K",
+      "targetId": "B"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "N",
+      "targetId": "B"
+    },
+    {
+      "capacity": 10,
+      "sourceId": "B",
+      "targetId": "D"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "A",
+      "targetId": "D"
+    },
+    {
+      "capacity": 10,
+      "sourceId": "B",
+      "targetId": "E"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "M",
+      "targetId": "G"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "L",
+      "targetId": "G"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "G",
+      "targetId": "E"
+    },
+    {
+      "capacity": 10,
+      "sourceId": "G",
+      "targetId": "H"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "O",
+      "targetId": "H"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "D",
+      "targetId": "I"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "D",
+      "targetId": "Q"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "C",
+      "targetId": "R"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "F",
+      "targetId": "R"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "E",
+      "targetId": "I"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "G",
+      "targetId": "I"
+    },
+    {
+      "capacity": 50,
+      "sourceId": "R",
+      "targetId": "OUT"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "J",
+      "targetId": "T"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "H",
+      "targetId": "S"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "H",
+      "targetId": "T"
+    },
+    {
+      "capacity": 15,
+      "sourceId": "T",
+      "targetId": "S"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "Q",
+      "targetId": "V"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "V",
+      "targetId": "I"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "V",
+      "targetId": "U"
+    },
+    {
+      "capacity": 20,
+      "sourceId": "U",
+      "targetId": "R"
+    },
+    {
+      "capacity": 40,
+      "sourceId": "I",
+      "targetId": "R"
+    },
+    {
+      "capacity": 35,
+      "sourceId": "S",
+      "targetId": "R"
+    },
+    {
+      "capacity": 5,
+      "sourceId": "S",
+      "targetId": "I"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "IN",
+      "type": 0,
+      "x": -1433.840721130371,
+      "y": 290.0445213317871
+    },
+    {
+      "id": "OUT",
+      "type": 1,
+      "x": 305.7854309082031,
+      "y": 298.36289978027344
+    },
+    {
+      "id": "A",
+      "type": 2,
+      "x": -348.1329936981201,
+      "y": -177.13770055770874
+    },
+    {
+      "id": "C",
+      "type": 2,
+      "x": -50.57030010223389,
+      "y": -176.34823322296143
+    },
+    {
+      "id": "F",
+      "type": 2,
+      "x": -44.23678946495056,
+      "y": 723.6778354644775
+    },
+    {
+      "id": "J",
+      "type": 2,
+      "x": -349.59518814086914,
+      "y": 722.9499168395996
+    },
+    {
+      "id": "K",
+      "type": 2,
+      "x": -649.4126663208008,
+      "y": -175.66965103149414
+    },
+    {
+      "id": "L",
+      "type": 2,
+      "x": -949.6023902893066,
+      "y": 725.7771873474121
+    },
+    {
+      "id": "M",
+      "type": 2,
+      "x": -949.5803749859333,
+      "y": 426.48377990722656
+    },
+    {
+      "id": "N",
+      "type": 2,
+      "x": -947.960770368576,
+      "y": 120.74305152893066
+    },
+    {
+      "id": "O",
+      "type": 2,
+      "x": -649.819504737854,
+      "y": 723.7458839416504
+    },
+    {
+      "id": "P",
+      "type": 2,
+      "x": -949.2817239761353,
+      "y": -176.46893501281738
+    },
+    {
+      "id": "B",
+      "type": 3,
+      "x": -751.9593868255615,
+      "y": 6.902605175971985
+    },
+    {
+      "id": "D",
+      "type": 3,
+      "x": -493.3268508911133,
+      "y": 88.98360443115234
+    },
+    {
+      "id": "E",
+      "type": 3,
+      "x": -765.8976368904114,
+      "y": 260.8890724182129
+    },
+    {
+      "id": "G",
+      "type": 3,
+      "x": -716.3394432067871,
+      "y": 516.4242706298828
+    },
+    {
+      "id": "H",
+      "type": 3,
+      "x": -473.0845413208008,
+      "y": 464.61595726013184
+    },
+    {
+      "id": "I",
+      "type": 3,
+      "x": -494.87550163269043,
+      "y": 277.924747467041
+    },
+    {
+      "id": "Q",
+      "type": 3,
+      "x": -242.6457633972168,
+      "y": -15.337130546569824
+    },
+    {
+      "id": "R",
+      "type": 3,
+      "x": -48.298874378204346,
+      "y": 298.2907829284668
+    },
+    {
+      "id": "S",
+      "type": 3,
+      "x": -300.6968104839325,
+      "y": 422.47490310668945
+    },
+    {
+      "id": "T",
+      "type": 3,
+      "x": -311.47562408447266,
+      "y": 604.8804607391357
+    },
+    {
+      "id": "U",
+      "type": 3,
+      "x": -178.6474494934082,
+      "y": 152.83239936828613
+    },
+    {
+      "id": "V",
+      "type": 3,
+      "x": -336.8334562778473,
+      "y": 135.77652835845947
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printemps des Sciences 2025 | Problème de flux Maximum</title>
+    <script src="https://d3js.org/d3.v7.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Printemps des Sciences 2025 | Problème de flux Maximum</h1>
+
+    <div class="container">
+        <div class="buttons">
+            <button id="compute-flow">(Re)calculer le Flux Maximum</button>
+            <button id="add-house">
+                Ajouter une Maison
+                <img src="./images/house.png" alt="Ajouter une Maison" width="20" height="20">
+            </button>
+            <button id="add-node">
+                Ajouter une Intersection
+                <img src="./images/plate.png" alt="Ajouter une Interesection" width="20" height="20">
+            </button>
+<!--            <button id="test-download">
+                test download
+            </button>
+            <button id="test-load">
+                test load
+            </button>-->
+        </div>
+
+        <div class="checkboxes">
+            <div class="switch-container">
+                <label class="switch">
+                    <input type="checkbox" id="switch-flow">
+                    <span class="slider"></span>
+                </label>
+                <a>Animer</a>
+            </div>
+
+            <div class="switch-container">
+                <label class="switch">
+                    <input type="checkbox" id="switch-render-unused" checked>
+                    <span class="slider"></span>
+                </label>
+                <a>Afficher les éléments inutilisés</a>
+            </div>
+
+            <div class="switch-container">
+                <label class="switch">
+                    <input type="checkbox" id="switch-render-source">
+                    <span class="slider"></span>
+                </label>
+                <a>Afficher la Source</a>
+            </div>
+
+            <div class="switch-container">
+                <label class="switch">
+                    <input type="checkbox" id="switch-render-pipe-label" checked>
+                    <span class="slider"></span>
+                </label>
+                <a>Afficher les Capacités</a>
+            </div>
+        </div>
+
+        <div class="perks">
+            <p id="calc-time">Temps de calcul : 0 ms</p>
+            <p id="max-flow">Flux Maximum : ?</p>
+        </div>
+
+        <div class="explanation">
+            <p>Contrôles</p>
+            <p> <b>Lier une maison/plaque</b> : Clique Droit > Lier à</p>
+            <p><b>Changer la capacité</b>  : Clique Droit > Capacité</p>
+            <p><b>Supprimer</b>  : Clique Droit > Supprimer</p>
+        </div>
+    </div>
+
+
+    <div class="svg-container">
+        <div class="tab-container">
+            <button id="switch-to-optimized-small" class="tab-button active">Petit</button>
+            <button id="switch-to-optimized-medium" class="tab-button">Moyen</button>
+            <button id="switch-to-city" class="tab-button">Ville</button>
+            <button id="switch-to-problem" class="tab-button">Problème</button>
+            <button id="switch-to-empty" class="tab-button">Vide</button>
+        </div>
+        <svg width="1400" height="700"></svg>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
